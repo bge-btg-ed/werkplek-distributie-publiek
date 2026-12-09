@@ -7,4 +7,4 @@ De catalogus bevat ondertekende Windows-updatepakketten. Voor de gedeelde AHK-sc
 ## Plugins
 
 - **MDView voor Total Commander** · [Upstreamrelease en broncode](https://github.com/jumpifequal/mdview-for-Total-Commander/releases/tag/mdview_382).
-- **MarkdownVisual voor Notepad++ x64** · bij elke gepubliceerde build staat een bronverwijzing in de versiemap.
+- **MarkdownVisual voor Notepad++ x64** · de nieuwste versie staat in `packages/markdownvisual/`. De versiemap bevat de installatie-zip en een link naar het bijbehorende bronarchief. [Nieuwste MarkdownVisual-pakket](https://github.com/bge-btg-ed/werkplek-distributie-publiek/tree/main/packages/markdownvisual)
